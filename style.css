@@ -1,0 +1,152 @@
+* {
+	box-sizing: border-box;
+}
+
+:root {
+	--ink: #20232a;
+	--muted: #5f6875;
+	--paper: #f6f2e9;
+	--panel: #e7eee8;
+	--line: #bdc9c0;
+	--accent: #b34d32;
+}
+
+body {
+	margin: 0;
+	color: var(--ink);
+	background: var(--paper);
+	font-family: Georgia, "Times New Roman", serif;
+	line-height: 1.65;
+}
+
+#navbar {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 270px;
+	height: 100vh;
+	padding: 2rem 1.5rem;
+	overflow-y: auto;
+	background: var(--panel);
+	border-right: 1px solid var(--line);
+}
+
+#navbar header {
+	margin-bottom: 1.5rem;
+	color: var(--accent);
+	font-size: 1.6rem;
+	font-weight: bold;
+	line-height: 1.2;
+}
+
+.nav-link {
+	display: block;
+	padding: 0.7rem 0;
+	color: var(--ink);
+	border-top: 1px solid var(--line);
+	text-decoration: none;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+	color: var(--accent);
+}
+
+#main-doc {
+	max-width: 900px;
+	margin-left: 270px;
+	padding: 3rem 4rem;
+}
+
+.inspector-panel {
+	margin-bottom: 3rem;
+	padding: 1.5rem;
+	background: #fffdf8;
+	border: 1px solid var(--line);
+}
+
+.inspector-panel label {
+	display: block;
+	margin-bottom: 0.6rem;
+	color: var(--accent);
+	font-size: 1.25rem;
+	font-weight: bold;
+}
+
+.inspector-controls {
+	display: flex;
+	gap: 0.6rem;
+}
+
+#string-input {
+	flex: 1;
+	min-width: 0;
+	padding: 0.7rem;
+	border: 1px solid var(--line);
+	font: inherit;
+}
+
+#inspect-button {
+	padding: 0.7rem 1rem;
+	color: #fffdf8;
+	background: var(--accent);
+	border: 0;
+	cursor: pointer;
+	font: inherit;
+}
+
+#inspection-result {
+	display: block;
+	margin-top: 1rem;
+	color: var(--muted);
+}
+
+.main-section {
+	padding: 0 0 3rem;
+	border-bottom: 1px solid var(--line);
+}
+
+.main-section + .main-section {
+	padding-top: 3rem;
+}
+
+.main-section header {
+	margin-bottom: 1rem;
+	color: var(--accent);
+	font-size: 2rem;
+	line-height: 1.2;
+}
+
+.main-section p {
+	max-width: 65ch;
+}
+
+code {
+	display: block;
+	width: fit-content;
+	max-width: 100%;
+	padding: 0.65rem 0.9rem;
+	overflow-x: auto;
+	color: #f6f2e9;
+	background: #20232a;
+	font-family: Consolas, monospace;
+}
+
+li {
+	margin: 0.35rem 0;
+}
+
+@media (max-width: 700px) {
+	#navbar {
+		position: static;
+		width: 100%;
+		height: auto;
+		border-right: 0;
+		border-bottom: 1px solid var(--line);
+	}
+
+	#main-doc {
+		margin-left: 0;
+		padding: 2rem 1.5rem;
+	}
+}

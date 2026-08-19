@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String Inspector Documentation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="navbar">
+        <header>String Inspector</header>
+        <a class="nav-link" href="#Getting_Started">Getting Started</a>
+        <a class="nav-link" href="#Inspecting_Strings">Inspecting Strings</a>
+        <a class="nav-link" href="#Matching_Patterns">Matching Patterns</a>
+        <a class="nav-link" href="#Transforming_Text">Transforming Text</a>
+        <a class="nav-link" href="#Reading_Results">Reading Results</a>
+    </nav>
+
+    <main id="main-doc">
+        <div class="inspector-panel">
+            <label for="string-input">Try the inspector</label>
+            <div class="inspector-controls">
+                <input id="string-input" type="text" placeholder="Enter a string">
+                <button id="inspect-button" type="button">Inspect</button>
+            </div>
+            <output id="inspection-result">Your result will appear here.</output>
+        </div>
+
+        <section class="main-section" id="Getting_Started">
+            <header>Getting Started</header>
+            <p>String Inspector helps you examine, compare, and transform text without changing your original value.</p>
+            <p>Begin with a string and choose an operation from the documentation below.</p>
+            <code>inspect("hello world")</code>
+            <ul>
+                <li>Keep the source string unchanged.</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Inspecting_Strings">
+            <header>Inspecting Strings</header>
+            <p>Inspection returns useful facts such as length, character count, and whether whitespace is present.</p>
+            <p>Indexes start at zero, so the first character is always at position 0.</p>
+            <code>length = text.length</code>
+            <ul>
+                <li>Review length before running a replacement.</li>
+                <li>Check leading and trailing whitespace separately.</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Matching_Patterns">
+            <header>Matching Patterns</header>
+            <p>Patterns let you find repeated formats such as email addresses, identifiers, or dates.</p>
+            <p>Use a regular expression when a literal search is not precise enough.</p>
+            <code>pattern.test(text)</code>
+            <ul>
+                <li>Start with the smallest pattern that works.</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Transforming_Text">
+            <header>Transforming Text</header>
+            <p>Transformations create a new value, leaving the input available for comparison.</p>
+            <p>Common transformations include trimming, changing case, and replacing matches.</p>
+            <code>cleanText = text.trim()</code>
+            <ul>
+                <li>Preview transformed text before copying it.</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Reading_Results">
+            <header>Reading Results</header>
+            <p>Results are grouped by operation so you can scan them quickly and verify each change.</p>
+            <p>Empty results indicate that the selected pattern was not found in the source string.</p>
+            <code>result.matches</code>
+            <ul>
+                <li>Compare result values with the original input.</li>
+            </ul>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
